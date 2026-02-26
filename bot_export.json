@@ -1,0 +1,14 @@
+{
+  "name": "atlasx-chatbot",
+  "description": "Estrutura modular para avaliação Myde",
+  "bots": [
+    "router.bot",
+    "welcome.bot",
+    "document-validation.bot",
+    "main.bot",
+    "ai-registration.bot",
+    "validation-cascade.bot",
+    "human-handoff.bot",
+    "finalization.bot"
+  ]
+}
